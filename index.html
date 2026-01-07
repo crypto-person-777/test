@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="CSS/style.css">
+	<title>Jogo</title>
+
+
+		<style>
+			body{
+				background: black;
+			}
+			#canvas{
+				border: 3px solid black;
+			}
+		</style>
+
+</head>
+<body>
+
+	<canvas id="canvas" width="1800px" height="800px"></canvas>
+
+
+
+	<script>
+		let x=1500
+		let y=20
+		let larg=200
+		let alt=20
+
+		canvas =document.getElementById('canvas');
+		ctx=canvas.getContext('2d');
+
+		ctx.fillStyle= 'green';
+		ctx.fillRect(x, y, larg, alt);
+
+		
+
+
+
+
+	</script>
+</body>
+</html>
